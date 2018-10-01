@@ -18,6 +18,12 @@
 ## Protocols
 
 ### 2018-10-01
+- worked out repository structure
+- using [Google colab](https://colab.research.google.com) for data processing and machine learning
+- data structure
+  - files with 500k float pairs (1M floats)
+  - filename `fm_$randomsting.iq` and `am_$randomsting.iq`
+  - translate binary float to python float with [struct unpack](https://docs.python.org/3/library/struct.html#struct.Struct.unpack)
 
 #### Ahmad Link collection
 - Welcome to Colab: https://colab.research.google.com/notebooks/welcome.ipynb#scrollTo=-Rh3-Vt9Nev9 
