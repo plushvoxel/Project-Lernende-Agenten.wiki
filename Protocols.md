@@ -1,0 +1,25 @@
+# Project Lernende Agenten
+
+## Goal
+- Train machine to recognize different signal modulation.
+
+## Protocols
+
+### 2018-09-24
+- Focus on AM and FM in the beginning
+
+#### ToDo
+
+| Jorge | Ahmad | Markus                  |
+|-------|-------|-------------------------|
+|Read about Python libraries and CNN | Look into Google API and [Jupyter](https://jupyter.org/) | Create training data set|
+
+
+## Protocols
+
+### 2018-10-01
+
+#### Ahmad Link collection
+- Welcome to Colab: https://colab.research.google.com/notebooks/welcome.ipynb#scrollTo=-Rh3-Vt9Nev9 
+- First Stepts with TF: https://developers.google.com/machine-learning/crash-course/first-steps-with-tensorflow/programming-exercises 
+- The Same: https://colab.research.google.com/notebooks/mlcc/first_steps_with_tensor_flow.ipynb?utm_source=mlcc&utm_campaign=colab-external&utm_medium=referral&utm_content=firststeps-colab&hl=en#scrollTo=r0eVyguIU80m
