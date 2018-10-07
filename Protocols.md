@@ -13,7 +13,7 @@
 | Jorge | Ahmad | Markus                  |
 |-------|-------|-------------------------|
 |Read about Python libraries and CNN | Look into Google API and [Jupyter](https://jupyter.org/) | Create training data set|
-|| Implement a small Application on Colab using Thensaflow which can categorize a small TestDataSet of signals||
+|| Implement a small Application on Colab using Tensorflow, which categorizes a small Set of test-data-signals||
 
 
 ## Protocols
