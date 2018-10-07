@@ -13,7 +13,7 @@
 | Jorge | Ahmad | Markus                  |
 |-------|-------|-------------------------|
 |Read about Python libraries and CNN | Look into Google API and [Jupyter](https://jupyter.org/) | Create training data set|
-| | Implement a small Application on Colab using Thensaflow which can categorize a small TestDataSet of signals|                     |
+|| Implement a small Application on Colab using Thensaflow which can categorize a small TestDataSet of signals||
 
 
 ## Protocols
@@ -22,7 +22,7 @@
 - worked out repository structure
 - using [Google colab](https://colab.research.google.com) for data processing and machine learning
 - using [Tensorflow](https://www.tensorflow.org/) for implementing a CNN.
-- using[Panda](https://pandas.pydata.org/) for data preparation.
+- using [Panda](https://pandas.pydata.org/) for data preparation.
 - data structure
   - files with 500k float pairs (1M floats)
   - filename `fm_$randomsting.iq` and `am_$randomsting.iq`
