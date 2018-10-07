@@ -21,6 +21,8 @@
 ### 2018-10-01
 - worked out repository structure
 - using [Google colab](https://colab.research.google.com) for data processing and machine learning
+- using [Tensorflow](https://www.tensorflow.org/) for implementing a CNN.
+- using[Panda](https://pandas.pydata.org/) for data preparation.
 - data structure
   - files with 500k float pairs (1M floats)
   - filename `fm_$randomsting.iq` and `am_$randomsting.iq`
