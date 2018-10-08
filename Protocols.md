@@ -4,14 +4,10 @@
 The files we want to analyze will be stored in the [I/Q format](https://en.wikipedia.org/wiki/In-phase_and_quadrature_components). They will be generated using [GNU Radio](https://wiki.gnuradio.org/index.php/Main_Page). In the beginning we want to focus on AM and FM signals.
 
 #### ToDo
-
 | Jorge | Ahmad | Markus                  |
 |-------|-------|-------------------------|
 |Read about Python libraries and CNN | Look into Google API and [Jupyter](https://jupyter.org/) | Create training data set|
 || Implement a small Application on Colab using Tensorflow, which categorizes a small Set of test-data-signals||
-
-
-## Protocols
 
 ### 2018-10-01
 - worked out repository structure
@@ -27,3 +23,16 @@ The files we want to analyze will be stored in the [I/Q format](https://en.wikip
 - Welcome to Colab: https://colab.research.google.com/notebooks/welcome.ipynb#scrollTo=-Rh3-Vt9Nev9 
 - First Stepts with TF: https://developers.google.com/machine-learning/crash-course/first-steps-with-tensorflow/programming-exercises 
 - The Same: https://colab.research.google.com/notebooks/mlcc/first_steps_with_tensor_flow.ipynb?utm_source=mlcc&utm_campaign=colab-external&utm_medium=referral&utm_content=firststeps-colab&hl=en#scrollTo=r0eVyguIU80m
+
+
+### 2018-10-08
+We tried to alter an example notebook to accept our dataset. We had success uploading the files, importing them and converting them to pandas DataFrame. We had problems with the features. Our approach was to input the tuples into the training, which is not supported by the API.
+[Link to last notebook](https://github.com/plushvoxel/Project-Lernende-Agenten-colab/blob/master/training_test.ipynb)
+
+Another problem we ran into is that our feature size is too big (1 Mio discrete floats). After some research we found a [paper](https://www.sciencedirect.com/science/article/pii/S016516849600165X) where they state that they reached a success rate of 98% using only 2048 samples.
+While this paper also talks about using more signal processing to reduce the input node amount to 5, we want to omit the additional signal processing and try to use 4096 input nodes.
+
+#### ToDo
+| Jorge | Ahmad | Markus |
+|-------|-------|--------|
+| Work through [crash course](https://developers.google.com/machine-learning/crash-course/) | Work through [crash course](https://developers.google.com/machine-learning/crash-course/) | Work through [crash course](https://developers.google.com/machine-learning/crash-course/), Create new training data set |
