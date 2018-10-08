@@ -36,3 +36,4 @@ While this paper also talks about using more signal processing to reduce the inp
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
 | Work through [crash course](https://developers.google.com/machine-learning/crash-course/) | Work through [crash course](https://developers.google.com/machine-learning/crash-course/) | Work through [crash course](https://developers.google.com/machine-learning/crash-course/), Create new training data set |
+| retry last notebook | retry last notebook | retry last notebook |
