@@ -1,12 +1,7 @@
-# Project Lernende Agenten
-
-## Goal
-- Train machine to recognize different signal modulation.
-
 ## Protocols
 
 ### 2018-09-24
-- Focus on AM and FM in the beginning
+The files we want to analyze will be stored in the [I/Q format](https://en.wikipedia.org/wiki/In-phase_and_quadrature_components). They will be generated using [GNU Radio](https://wiki.gnuradio.org/index.php/Main_Page). In the beginning we want to focus on AM and FM signals.
 
 #### ToDo
 
