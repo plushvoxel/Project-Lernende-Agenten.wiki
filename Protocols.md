@@ -43,10 +43,18 @@ While this paper also talks about using more signal processing to reduce the inp
 We are using a TensorFlow DNNClassifier to classify 2040 sample-signal-sets.
 So far the Network can distinguish between am and fm.
 Our best Results had been with the configuration
-training_set_size = 1530
-validating_set_size = 510
-learning_rate = 0.03
-steps = 153
-batch_size = 10
-hidden_layer = [2048, 1024]
-reaching 96-97%
+* training_set_size = 1530
+* validating_set_size = 510
+* learning_rate = 0.03
+* steps = 153
+* batch_size = 10
+* hidden_layer = [2048, 1024]
+reaching 96-97% accuracy
+![](https://github.com/plushvoxel/Project-Lernende-Agenten/blob/master/image.png?raw=true)
+Looking at the loggloss over time, the training-loss is steadily decreasing, so as the validating.
+To smooth the loss out and increase the accuracy, we are implementing an automated routine, testing different configuration, saving the results in logg-files.
+To make things more interesting, we try to record real radio signals, using them as test-samples in the future.
+#### ToDo
+| Jorge | Ahmad | Markus |
+|-------|-------|--------|
+|Implement the routine for automatized testing of different configurations.|Implement a useful way of test-logging and saving the best networks|recording real radio-signals and put them into usable tar-files. Also increasing the self-created sample size.|
