@@ -70,7 +70,8 @@ We implemented an automatitisation of testing different configurations by using 
 * batch_size = 1
 * hidden_layer = [4096, 2048, 1024]
 reaching 95% accuracy
-![confusion Matrix](https://imgur.com/hCsRdZ4)
+![Confussion Matrix](https://imgur.com/hCsRdZ4)
+![Confussion Matrix](https://imgur.com/bA4OICa)
 #### ToDo
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
