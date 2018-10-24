@@ -58,3 +58,20 @@ To make things more interesting, we try to record real radio signals, using them
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
 |Implement the routine for automatized testing of different configurations.|Implement a useful way of test-logging and saving the best networks|recording real radio-signals and put them into usable tar-files. Also increasing the self-created sample size.|
+
+
+### 2018-10-24
+We implemented an automatitisation of testing different configurations by using each multiple times and calculating an average over them. We started to interpret the test results and found promising configurations.
+
+* training_set_size = 1530
+* validating_set_size = 510
+* learning_rate = 0.1
+* steps = 1530
+* batch_size = 1
+* hidden_layer = [4096, 2048, 1024]
+reaching 95% accuracy
+![confusion Matrix](https://imgur.com/hCsRdZ4)
+#### ToDo
+| Jorge | Ahmad | Markus |
+|-------|-------|--------|
+||||
