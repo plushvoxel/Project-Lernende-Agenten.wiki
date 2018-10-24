@@ -63,10 +63,11 @@ To make things more interesting, we try to record real radio signals, using them
 ### 2018-10-24
 We implemented an automatitisation of testing different configurations by using each multiple times and calculating an average over them. We started to interpret the test results and found promising configurations.
 
-* training_set_size = 1530
-* validating_set_size = 510
+* training_set_size = 1224
+* validating_set_size = 408
+* test_set_size = 408
 * learning_rate = 0.1
-* steps = 1530
+* steps = 1224
 * batch_size = 1
 * hidden_layer = [4096, 2048, 1024]
 reaching 95% accuracy
@@ -74,7 +75,9 @@ reaching 95% accuracy
 ![Confussion Matrix](https://github.com/plushvoxel/Project-Lernende-Agenten/blob/master/confussion.png)
 ![LogLoss Error](https://github.com/plushvoxel/Project-Lernende-Agenten/blob/master/logloss.png)
 
+We also implemented code to receive signals out of the air. So far we can only receive 2 classes of signal-files.
+
 #### ToDo
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
-| | | |
+|working into field of saving models|implent a way to add more classes into the classifier| add more signal-types into our data-set|
