@@ -71,8 +71,8 @@ We implemented an automatitisation of testing different configurations by using 
 * hidden_layer = [4096, 2048, 1024]
 reaching 95% accuracy
 
-![Confussion Matrix](https://imgur.com/hCsRdZ4)
-![Confussion Matrix](https://imgur.com/bA4OICa)
+![Confussion Matrix](https://github.com/plushvoxel/Project-Lernende-Agenten/blob/master/confussion.png)
+![LogLoss Error](https://github.com/plushvoxel/Project-Lernende-Agenten/blob/master/logloss.png)
 
 #### ToDo
 | Jorge | Ahmad | Markus |
