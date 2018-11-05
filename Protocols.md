@@ -81,3 +81,12 @@ We also implemented code to receive signals out of the air. So far we can only r
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
 |working into field of saving models|implent a way to add more classes into the classifier| add more signal-types into our data-set|
+
+
+### 2018-10-24
+We ran into some problems with Google colab. The amount of data is so much that memory warnings appear and the runtime resets. We want to address that problem by one the one hand getting the code to run on our local machine or maybe switch to the HAW compute cloud, and on the other and by reducing / trimming the data and boiling it down to essential features.
+
+#### ToDo
+| Jorge | Ahmad | Markus |
+|-------|-------|--------|
+|continue working on saving of models|reducing data samples|adapting code to run on local machine|
