@@ -10,5 +10,6 @@ author = fairytales01
 
 ncnt = 0
 with tf.Session() as sess:
+
     new_saver = tf.train.import_meta_graph(meta01)
     new_saver.restore(sess, author)
