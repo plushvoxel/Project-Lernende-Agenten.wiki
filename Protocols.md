@@ -92,3 +92,20 @@ We also work on saving models for each configuration.
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
 |continue working on saving of models|reducing data samples|adapting code to run on local machine|
+
+### 2018-11-14
+In addition to adding recorded samples we also quartered the sample size from 2048 samples to 512 samples (1024 floats in total). Putting this into our [current code](https://colab.research.google.com/github/plushvoxel/Project-Lernende-Agenten-colab/blob/master/2018_11_12_marble_512samples.ipynb) yielded good results - down to `0.56` LogLoss error on validation data - using a fully connected NN with three hidden layers with `1024, 512, 256` nodes.
+![LogLoss vs. Period](https://i.imgur.com/OP5FsDH.png)
+![Confusion Matrix](https://i.imgur.com/tkGDwZY.png)
+
+Another approach we want to try is to reduce the feature size even more, by calculating meta information, e.g. the ration between maximum and average amplitude.
+
+We are also still lacking the third signal type that we wanted to introduce at this point.
+
+The achievements of this week are that we managed to get the code running in the Google colab and that it yields good results so far. Also the graph indicates no drastic overfitting.
+
+
+#### ToDo
+| Jorge | Ahmad | Markus |
+|-------|-------|--------|
+| | | Adding third signal type and adapting code to it. |
