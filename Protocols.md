@@ -100,6 +100,7 @@ In addition to adding recorded samples we also quartered the sample size from 20
 
 Another approach we want to try is to reduce the feature size even more, by calculating meta information, e.g. the ration between maximum and average amplitude.
 
+We implemented the saving of the best model. Next step is to be able to load a saved model and test samples with it.
 We are also still lacking the third signal type that we wanted to introduce at this point.
 
 The achievements of this week are that we managed to get the code running in the Google colab and that it yields good results so far. Also the graph indicates no drastic overfitting.
@@ -108,4 +109,31 @@ The achievements of this week are that we managed to get the code running in the
 #### ToDo
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
-| |Adding cross-features| Adding third signal type and adapting code to it. |
+| Implement the loading and testing of a saved model| Defining new features | Adding third signal type and adapting code to it. |
+
+### 2018-11-14 First results for 3 classes
+Sadly the runtime disconnected after the first calculation, but the results of this calculation look promising.
+![LogLoss vs. Period](https://i.imgur.com/mghCsx8.png)
+![Confusion Matrix](https://i.imgur.com/POmfHrR.png)
+```
+Training model...
+LogLoss error (on validation data):
+  period 00 : 4.36
+  period 01 : 2.66
+  period 02 : 1.46
+  period 03 : 1.03
+  period 04 : 1.00
+  period 05 : 1.24
+  period 06 : 2.06
+  period 07 : 0.57
+  period 08 : 0.73
+  period 09 : 0.45
+Model training finished.
+Final accuracy (validation data): 0.99
+[input: 1024, 1024, 512, output 3]
+0.1
+19704
+6568
+1
+0.9878197320341048
+```
