@@ -113,6 +113,7 @@ The achievements of this week are that we managed to get the code running in the
 
 ### 2018-11-18 First results for 3 classes
 Sadly the runtime disconnected after the first calculation, but the results of this calculation look promising.
+
 ![LogLoss vs. Period](https://i.imgur.com/mghCsx8.png)
 ![Confusion Matrix](https://i.imgur.com/POmfHrR.png)
 ```
