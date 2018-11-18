@@ -108,4 +108,4 @@ The achievements of this week are that we managed to get the code running in the
 #### ToDo
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
-| | | Adding third signal type and adapting code to it. |
+| |Adding cross-features| Adding third signal type and adapting code to it. |
