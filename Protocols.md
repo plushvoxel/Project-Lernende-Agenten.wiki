@@ -114,6 +114,8 @@ The achievements of this week are that we managed to get the code running in the
 ### 2018-11-18 First results for 3 classes
 Sadly the runtime disconnected after the first calculation, but the results of this calculation look promising.
 
+<a href="https://colab.research.google.com/github/plushvoxel/Project-Lernende-Agenten-colab/blob/master/2018_11_18_marble_3classes_512samples.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+
 ![LogLoss vs. Period](https://i.imgur.com/mghCsx8.png)
 ![Confusion Matrix](https://i.imgur.com/POmfHrR.png)
 ```
