@@ -140,3 +140,164 @@ Final accuracy (validation data): 0.99
 1
 0.9878197320341048
 ```
+
+### 2018-12-01
+After some code adaption we managed to get the code running on a local machine. We also refactored the [code](https://github.com/plushvoxel/Project-Lernende-Agenten/tree/dev/src) into sperate python modules.
+
+| Hidden Nodes | learning_rate | batch_size | Final accuracy     |
+|--------------|---------------|------------|--------------------|
+| 258, 129     | 0.1           | 1          | 0.9925395858708892 |
+| 258, 129, 64 | 0.1           | 1          | 0.9922350791717418 |
+
+#### 258, 129
+![](https://i.imgur.com/9mTjVQf.png)
+![](https://i.imgur.com/MdhNQA8.png)
+
+#### 258, 129, 64
+![](https://i.imgur.com/JWUoer9.png)
+![](https://i.imgur.com/DR6rJdF.png)
+
+<details>
+    <summary>
+        Detailed Training output
+    </summary>
+    
+```
+Training model...
+LogLoss error (on validation data):
+  period 00 : 1.23
+  period 01 : 0.96
+  period 02 : 0.52
+  period 03 : 0.61
+  period 04 : 0.40
+  period 05 : 0.68
+  period 06 : 0.41
+  period 07 : 0.46
+  period 08 : 0.28
+  period 09 : 0.26
+Model training finished.
+Final accuracy (validation data): 0.99
+[258, 129]
+0.1
+19704
+6568
+1
+0.9913215590742996
+Training model...
+LogLoss error (on validation data):
+  period 00 : 1.33
+  period 01 : 0.60
+  period 02 : 0.66
+  period 03 : 0.60
+  period 04 : 0.71
+  period 05 : 0.34
+  period 06 : 0.31
+  period 07 : 0.26
+  period 08 : 0.35
+  period 09 : 0.25
+Model training finished.
+Final accuracy (validation data): 0.99
+[258, 129]
+0.1
+19704
+6568
+1
+0.9920828258221681
+Training model...
+LogLoss error (on validation data):
+  period 00 : 1.07
+  period 01 : 1.15
+  period 02 : 0.62
+  period 03 : 0.48
+  period 04 : 0.53
+  period 05 : 0.45
+  period 06 : 0.36
+  period 07 : 0.38
+  period 08 : 0.32
+  period 09 : 0.24
+Model training finished.
+Final accuracy (validation data): 0.99
+[258, 129]
+0.1
+19704
+6568
+1
+0.9925395858708892
+Training model...
+LogLoss error (on validation data):
+  period 00 : 1.21
+  period 01 : 0.67
+  period 02 : 0.53
+  period 03 : 0.49
+  period 04 : 0.41
+  period 05 : 0.33
+  period 06 : 0.27
+  period 07 : 0.35
+  period 08 : 0.33
+  period 09 : 0.24
+Model training finished.
+Final accuracy (validation data): 0.99
+[258, 129, 64]
+0.1
+19704
+6568
+1
+0.9899512789281364
+Training model...
+LogLoss error (on validation data):
+  period 00 : 1.60
+  period 01 : 1.21
+  period 02 : 0.60
+  period 03 : 0.62
+  period 04 : 0.43
+  period 05 : 0.41
+  period 06 : 0.51
+  period 07 : 0.28
+  period 08 : 0.30
+  period 09 : 0.28
+Model training finished.
+Final accuracy (validation data): 0.99
+[258, 129, 64]
+0.1
+19704
+6568
+1
+0.9922350791717418
+Training model...
+LogLoss error (on validation data):
+  period 00 : 1.49
+  period 01 : 0.87
+  period 02 : 0.72
+  period 03 : 0.41
+  period 04 : 0.48
+  period 05 : 0.38
+  period 06 : 0.62
+  period 07 : 0.29
+  period 08 : 0.25
+  period 09 : 0.33
+Model training finished.
+Final accuracy (validation data): 0.99
+[258, 129, 64]
+0.1
+19704
+6568
+1
+0.991626065773447
+```
+
+</details>
+
+
+
+#### Meeting Today
+We discussed wheter a RNN or a CNN would be a better fit to our use case.
+Regardless of that we need to generate new data. The goal is to have data where the center tune frequency is not in the middle of the spectrum, i.e. the samples are shifted to the left or to the right.
+This is to adress the problem that we currently train our machine to recognize "the cat in the middle of the picture" which might/will result in the machine not recognizing when "the cat is on the right side of the picture".
+The current goal is to conduct more online research to either write an implementation from scratch or to find an implementation that we can modify.
+
+
+
+#### ToDo
+| Jorge | Ahmad | Markus |
+|-------|-------|--------|
+| Research | Research and implementation of LSTM | Capture new data / modify the existing data. Refactor more. |
