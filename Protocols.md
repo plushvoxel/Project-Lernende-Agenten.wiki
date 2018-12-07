@@ -295,9 +295,17 @@ Regardless of that we need to generate new data. The goal is to have data where 
 This is to adress the problem that we currently train our machine to recognize "the cat in the middle of the picture" which might/will result in the machine not recognizing when "the cat is on the right side of the picture".
 The current goal is to conduct more online research to either write an implementation from scratch or to find an implementation that we can modify.
 
-
-
 #### ToDo
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
 | Research | Research and implementation of LSTM | Capture new data / modify the existing data. Refactor more. |
+
+### 2018-12-07
+We trained our network with the four classes (FM radio, pager, power socket remote, and no signal). The result yielded an accuracy of 90.2%. As one can see, the log loss error was still in a downward trend at the end of training, indicating that more training would result in a better accuracy.
+![LogLoss vs. Period](https://i.imgur.com/u1AfB8H.png)
+![Confusion Matrix](https://i.imgur.com/43Vd4ii.png)
+
+#### ToDo
+| Jorge | Ahmad | Markus |
+|-------|-------|--------|
+|  |  |  |
