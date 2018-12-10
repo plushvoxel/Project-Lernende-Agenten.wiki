@@ -304,8 +304,9 @@ The current goal is to conduct more online research to either write an implement
 We trained our network with the four classes (FM radio, pager, power socket remote, and no signal). The result yielded an accuracy of 90.2%. As one can see, the log loss error was still in a downward trend at the end of training, indicating that more training would result in a better accuracy.
 ![LogLoss vs. Period](https://i.imgur.com/u1AfB8H.png)
 ![Confusion Matrix](https://i.imgur.com/43Vd4ii.png)
-
+To make out System more consistent, once the signal is not being centered, we decided to try an LSTM.
+After disappointing results of unter 30% accuracy, we now decided to go for a CNN
 #### ToDo
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
-|  |  |  |
+|  |Implementing a basic CNN application for first testing|  |
