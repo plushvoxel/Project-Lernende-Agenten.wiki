@@ -305,7 +305,7 @@ We trained our network with the four classes (FM radio, pager, power socket remo
 ![LogLoss vs. Period](https://i.imgur.com/u1AfB8H.png)
 ![Confusion Matrix](https://i.imgur.com/43Vd4ii.png)
 To make out System more consistent, once the signal is not being centered, we decided to try an LSTM.
-After disappointing results of unter 30% accuracy, we now decided to go for a CNN
+After disappointing results of unter 30% accuracy, we now decided to go for a CNN.
 #### ToDo
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
