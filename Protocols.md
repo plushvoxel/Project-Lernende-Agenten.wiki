@@ -309,4 +309,4 @@ After disappointing results of unter 30% accuracy, we now decided to go for a CN
 #### ToDo
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
-|  |Implementing a basic CNN application for first testing|  |
+|  |Implementing a basic CNN application for first testing|Creating the new classification "noSignal" and testing our System with it|
