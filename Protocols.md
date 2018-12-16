@@ -310,3 +310,10 @@ After disappointing results of unter 30% accuracy, we now decided to go for a CN
 | Jorge | Ahmad | Markus |
 |-------|-------|--------|
 |  |Implementing a basic CNN application for first testing|Creating the new classification "noSignal" and measuring the accuracy|
+### 2018-12-16
+We managed to make the CNN work, but duo the big amount of channels we opened, the network takes too long to train. To make the network more usable, we may lower the amount of channels in each layer and see if can reduce the amount of layers.
+The fine-tuning of the network will be held in the class tomorrow and we hope to find a suitable result for our needs.
+After that we may work on making the application more user-friendly and start preparing us for the big presentation in the next year.
+| Jorge | Ahmad | Markus |
+|-------|-------|--------|
+|  |Debugging the CNN-Implementation|Debugging the CNN-Implementation|
