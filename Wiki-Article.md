@@ -62,7 +62,24 @@ we can use it in our program.
 
 ## Machine learning
 
+
 ### Colab
+
+We wrote our code in python on [Google Colab](https://colab.research.google.com/). It's an online python
+interpreter that runs on google servers and for example can use provided GPUs for faster data processing.
+
+
+### Architecture
+
+
+#### Fully Connected
+
+TEXT GOES HERE
+
+
+#### CNN
+
+TEXT GOES HERE
 
 
 ## Lessons Learned
