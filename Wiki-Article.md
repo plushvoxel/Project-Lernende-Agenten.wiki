@@ -76,6 +76,6 @@ can go we discovered that 128 samples (256 floats) are enough to get an accuracy
 of >99% while consuming less memory and training faster.
 
 
-## Colab is nice for playing around...
+### Colab is nice for playing around...
 
 ... but as soon as you want to process more data for a longer time, you have to deal with disconnects. Also loading big amounts of data into Colab is hard and cumbersome, because each sessions brings a new reset file system - you have to upload each time. There are also other [flaws in ipython notebooks](https://www.youtube.com/watch?v=7jiPeIFXb6U) and they encourage worst practices like saving a new file each time instead of using the version control system (out git repo is cluttered with notebooks).
