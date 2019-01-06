@@ -30,6 +30,9 @@ Since we work with digital data, we use the [discrete Fourier transform](https:/
 
 ![](https://upload.wikimedia.org/wikipedia/commons/7/72/Fourier_transform_time_and_frequency_domains_%28small%29.gif)
 
+We chose to use the FFT representation of the signal because it's also what most radio operators look at to
+identify a signal.
+
 
 ### Signal reception
 
@@ -55,6 +58,12 @@ This means that each samples gives us two floats - each file with 128 samples co
 
 All the files of one signal type (e.g. pager) we pack into one .tar file, upload it to a server so that later
 we can use it in our program.
+
+
+## Machine learning
+
+### Colab
+
 
 ## Lessons Learned
 
