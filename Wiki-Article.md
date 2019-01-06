@@ -5,19 +5,19 @@ For an amateur radio enthusiast or a security researcher it's necessary to be
 be able to identify and demodulate unknown signals in order to make sense of them.
 In this project we aimed to train a machine to do this identification for us.
 
-## Radio Signal Basics and Fourier Transformation
+
+## Radio Signal Basics
+
 The transmission of a radio signal is comparable to the transmission of a sound
 signal. Just instead of pressure waves we transmit electromagnetic waves; instead
 of a speaker to transmit the signal an antenna is used and instead of a microphone
 to pick up the signal yet another antenna is used.
 
-To receive radio signals for our project we use a [software-defined radio](https://en.wikipedia.org/wiki/Software-defined_radio) (SDR). One can compare the
-functionality of an SDR to the one of a USB sound card. It's basically a very fast
-analog-digital-converter with some extra electronics to tune into different frequencies.
-For immedaite dataprocessing we use [GNU Radio](https://www.gnuradio.org/).
+
+### Fourier Transformation
 
 One way to represent a signal is time based - meaning that for each point in time
-we have a value. This is the same a the wave representation of an audio track.
+we have a value. This is the same as the wave representation of an audio track.
 On the x-axis we have the time and on the y-axis we have the amplitude.
 
 ![Audacity screenshot](https://upload.wikimedia.org/wikipedia/commons/5/53/Audacity_2-2-0_Light_theme.png)
@@ -29,6 +29,31 @@ called [Fourier transform](https://en.wikipedia.org/wiki/Fourier_transform) is u
 Since we work with digital data, we use the [discrete Fourier transform](https://en.wikipedia.org/wiki/Discrete_Fourier_transform).
 
 ![](https://upload.wikimedia.org/wikipedia/commons/7/72/Fourier_transform_time_and_frequency_domains_%28small%29.gif)
+
+
+### Signal reception
+
+To receive radio signals for our project we use a [software-defined radio](https://en.wikipedia.org/wiki/Software-defined_radio) (SDR). One can compare the
+functionality of an SDR to the one of a USB sound card. It's basically a very fast
+analog-digital-converter with some extra electronics to tune into different frequencies.
+For immedaite dataprocessing we use [GNU Radio](https://www.gnuradio.org/).
+
+For training our model we use the FFT representation of the signal.
+Our parameters for all captures are:
+- 2 million samples per second (2MS/s)
+- 75kHz low pass filter
+- downsampling to 150kS/s
+- FFT over 128 samples
+
+As an example you can see the here the flow graph for receiving pager signals:
+![pager signal flow graph](https://i.imgur.com/fzArzQW.png?1)
+The FFT outputs are written to `stdout`. Using the Unix program [split](https://en.wikipedia.org/wiki/Split_(Unix))
+we then split the output stream into multiple file so that each file contains one FFT snippet (128 samples).
+
+Each of these samples consist of an [in-phase and quadrature component](https://en.wikipedia.org/wiki/In-phase_and_quadrature_components).
+This means that each samples gives us two floats - each file with 128 samples contains 256 floats.
+All the files of one signal type (e.g. pager) we pack into one .tar file, upload it to a server so that later
+we can use it in out program.
 
 ## Lessons Learned
 
