@@ -69,18 +69,12 @@ We wrote our code in python on [Google Colab](https://colab.research.google.com/
 interpreter that runs on google servers and for example can use provided GPUs for faster data processing.
 
 
-### Architecture
+### Neural networks
+We tried different kinds of neural networks. We started by using a fully connected neural network then
+moved to a recurrent neural network but with poor results.
+After having bad results 
 
-
-#### Fully Connected
-
-TEXT GOES HERE
-
-
-#### CNN
-
-TEXT GOES HERE
-
+We used python with tensorflow and keras to implement those networks.
 
 ## Lessons Learned
 
