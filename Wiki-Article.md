@@ -48,7 +48,7 @@ Our parameters for all captures are:
 - downsampling to 150kS/s
 - FFT over 128 samples
 
-As an example you can see the here the flow graph for receiving pager signals:
+As an example you can see here the flow graph for receiving pager signals:
 ![pager signal flow graph](https://i.imgur.com/fzArzQW.png?1)
 The FFT outputs are written to `stdout`. Using the Unix program [split](https://en.wikipedia.org/wiki/Split_(Unix))
 we then split the output stream into multiple file so that each file contains one FFT snippet (128 samples).
