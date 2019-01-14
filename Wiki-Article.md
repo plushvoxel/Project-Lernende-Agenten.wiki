@@ -72,7 +72,7 @@ interpreter that runs on google servers and for example can use provided GPUs fo
 ### Neural networks
 We tried different kinds of neural networks. We started by using a fully connected neural network then
 moved to a recurrent neural network but with poor results.
-After having bad results 
+After having bad results we ended up using a convolutional neural network.
 
 We used python with tensorflow and keras to implement those networks.
 
